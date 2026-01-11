@@ -1,0 +1,24 @@
+# Virtual environments
+.venv/
+nlp-llm-project/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Environment variables / secrets
+.env
+.env.*
+
+# Logs and outputs
+*.log
+benchmark/results/
+backend/.cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Editors
+.vscode/
+.idea/
